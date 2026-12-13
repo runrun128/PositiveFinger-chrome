@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
   "name": "ポジティブフィンガー",
-  "version": "0.2.1",
-  "description": "使うページだけでオンにする、ポジティブなことばと相棒のChrome版プロトタイプ。入力文は送信・保存しません。",
+  "version": "0.3.0",
+  "description": "使うページだけでオンにする、ポジティブなことばと相棒のChrome版。入力文は送信・保存しません。",
   "permissions": [
     "activeTab",
     "scripting",
