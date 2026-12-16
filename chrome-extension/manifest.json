@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "ポジティブフィンガー",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "description": "使うページだけでオンにする、ポジティブなことばと相棒のChrome版。入力文は送信・保存しません。",
   "permissions": [
     "activeTab",
@@ -32,7 +32,7 @@
     "128": "icons/icon128.png"
   },
   "content_security_policy": {
-    "extension_pages": "script-src 'self'; object-src 'none'; connect-src https://ctyzaihzltcncspujmnb.supabase.co"
+    "extension_pages": "script-src 'self' 'wasm-unsafe-eval'; object-src 'none'; connect-src https://ctyzaihzltcncspujmnb.supabase.co"
   },
   "optional_host_permissions": [
     "https://*/*",
